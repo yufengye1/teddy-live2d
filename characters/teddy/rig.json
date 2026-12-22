@@ -1,0 +1,405 @@
+{
+  "schema": 2,
+  "modelName": "Teddy — Qwen Image 3.0 Live2D studio rig",
+  "version": "1.0.0",
+  "headPivot": [
+    432,
+    190
+  ],
+  "neckPivot": [
+    432,
+    242
+  ],
+  "eyeLCenter": [
+    470,
+    168
+  ],
+  "eyeRCenter": [
+    401,
+    168
+  ],
+  "mouthCenter": [
+    436,
+    204
+  ],
+  "bust": false,
+  "hairHang": 0.85,
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        432,
+        110
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "parts/back_hair.png",
+      "bounds": {
+        "x": 178,
+        "y": 48,
+        "w": 529,
+        "h": 634
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "leg_R",
+      "name": "Right Leg",
+      "nameZh": "右腿",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        399,
+        770
+      ],
+      "meshCols": 5,
+      "meshRows": 12,
+      "src": "parts/leg_R.png",
+      "bounds": {
+        "x": 368,
+        "y": 746,
+        "w": 59,
+        "h": 296
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "leg_L",
+      "name": "Left Leg",
+      "nameZh": "左腿",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        472,
+        770
+      ],
+      "meshCols": 5,
+      "meshRows": 12,
+      "src": "parts/leg_L.png",
+      "bounds": {
+        "x": 442,
+        "y": 746,
+        "w": 67,
+        "h": 296
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "shoe_R",
+      "name": "Right Shoe",
+      "nameZh": "右鞋",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        400,
+        1030
+      ],
+      "meshCols": 5,
+      "meshRows": 5,
+      "src": "parts/shoe_R.png",
+      "bounds": {
+        "x": 374,
+        "y": 1008,
+        "w": 57,
+        "h": 133
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "shoe_L",
+      "name": "Left Shoe",
+      "nameZh": "左鞋",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        465,
+        1030
+      ],
+      "meshCols": 5,
+      "meshRows": 5,
+      "src": "parts/shoe_L.png",
+      "bounds": {
+        "x": 433,
+        "y": 1008,
+        "w": 58,
+        "h": 134
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Pleated Skirt",
+      "nameZh": "荷叶边裙摆",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        432,
+        430
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/skirt_pleated.png",
+      "bounds": {
+        "x": 213,
+        "y": 408,
+        "w": 439,
+        "h": 384
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        338,
+        302
+      ],
+      "meshCols": 6,
+      "meshRows": 12,
+      "src": "parts/arm_R.png",
+      "bounds": {
+        "x": 243,
+        "y": 288,
+        "w": 116,
+        "h": 346
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 7,
+      "pivot": [
+        526,
+        302
+      ],
+      "meshCols": 6,
+      "meshRows": 12,
+      "src": "parts/arm_L.png",
+      "bounds": {
+        "x": 503,
+        "y": 288,
+        "w": 116,
+        "h": 346
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "脸底",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        432,
+        185
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "parts/face_base.png",
+      "bounds": {
+        "x": 368,
+        "y": 66,
+        "w": 128,
+        "h": 221
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "jacket_torso",
+      "name": "Bodice & Sleeves",
+      "nameZh": "上衣与泡泡袖",
+      "group": "body",
+      "zIndex": 9,
+      "pivot": [
+        432,
+        330
+      ],
+      "meshCols": 10,
+      "meshRows": 10,
+      "src": "parts/jacket_torso.png",
+      "bounds": {
+        "x": 284,
+        "y": 230,
+        "w": 295,
+        "h": 184
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Eye",
+      "nameZh": "右眼",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        401,
+        168
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 373,
+        "y": 146,
+        "w": 56,
+        "h": 45
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Eye",
+      "nameZh": "左眼",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        470,
+        168
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 441,
+        "y": 146,
+        "w": 58,
+        "h": 45
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Mouth",
+      "nameZh": "张嘴",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        436,
+        208
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 412,
+        "y": 191,
+        "w": 49,
+        "h": 35
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Mouth",
+      "nameZh": "闭合嘴型",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        436,
+        202
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "parts/mouth_closed.png",
+      "bounds": {
+        "x": 412,
+        "y": 190,
+        "w": 49,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Eye",
+      "nameZh": "右眼闭合",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        401,
+        168
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "parts/eye_R_closed.png",
+      "bounds": {
+        "x": 387,
+        "y": 154,
+        "w": 42,
+        "h": 33
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Eye",
+      "nameZh": "左眼闭合",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        470,
+        168
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "parts/eye_L_closed.png",
+      "bounds": {
+        "x": 444,
+        "y": 154,
+        "w": 41,
+        "h": 34
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Hair",
+      "nameZh": "前发",
+      "group": "hair",
+      "zIndex": 16,
+      "pivot": [
+        432,
+        95
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "parts/hair_bangs.png",
+      "bounds": {
+        "x": 332,
+        "y": 59,
+        "w": 201,
+        "h": 185
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}

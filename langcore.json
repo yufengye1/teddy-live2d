@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "Teddy · Qwen Live2D",
+    "zh-TW": "Teddy · Qwen Live2D",
+    "en": "Teddy · Qwen Live2D",
+    "ja": "Teddy · Qwen Live2D",
+    "ko": "Teddy · Qwen Live2D"
+  },
+  "description": "17-part pink-haired Live2D character with Qwen Image 3.0 redraw, expressive eyes, lip shapes and default hair/skirt physics.",
+  "author": "yufengye1",
+  "license": "All Rights Reserved",
+  "characters": [
+    {
+      "id": "teddy",
+      "pack": "characters/teddy/pack.json"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "teddy",
+  "creator": {
+    "name": "Qwen Image 3.0 · 本地重绘（参考图作者未核实）",
+    "url": "https://help.aliyun.com/zh/model-studio/qwen-image-generation-and-editing-api-reference"
+  },
+  "order": 100,
+  "accent": "#E77CA8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.12,
+      "offsetY": 6
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "Teddy",
+      "studioTitle": "Teddy Studio",
+      "tagline": "Qwen Image 3.0 重绘 · 17 件 Live2D 分层",
+      "featureHint": "粉发长卷发摆动、视线跟随、自然眨眼与说话口型",
+      "keywords": "Teddy 泰迪 粉发 长卷发 Live2D Qwen 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "Teddy",
+      "studioTitle": "Teddy Studio",
+      "tagline": "Qwen Image 3.0 重繪 · 17 件 Live2D 分層",
+      "featureHint": "粉髮長捲髮擺動、視線跟隨、自然眨眼與說話口型",
+      "keywords": "Teddy 泰迪 粉髮 長捲髮 Live2D Qwen 換角色 switch character"
+    },
+    "en": {
+      "name": "Teddy",
+      "studioTitle": "Teddy Studio",
+      "tagline": "Qwen Image 3.0 redraw · 17-part Live2D rig",
+      "featureHint": "Long pink curls sway, eyes follow, natural blinks and speaking mouth shapes",
+      "keywords": "Teddy pink hair long curls Live2D Qwen live portrait switch character"
+    },
+    "ja": {
+      "name": "Teddy",
+      "studioTitle": "Teddy Studio",
+      "tagline": "Qwen Image 3.0 リドロー・17パーツ Live2D",
+      "featureHint": "ピンクの長い巻き髪が揺れ、視線が追従し、まばたきと口パクができます",
+      "keywords": "Teddy ピンク髪 ロングヘア Live2D Qwen キャラ切替 switch character"
+    },
+    "ko": {
+      "name": "Teddy",
+      "studioTitle": "Teddy Studio",
+      "tagline": "Qwen Image 3.0 리드로 · 17파츠 Live2D",
+      "featureHint": "긴 분홍색 웨이브 헤어가 흔들리고 시선이 따라가며 자연스럽게 눈을 깜빡이고 말할 수 있습니다",
+      "keywords": "Teddy 핑크 헤어 긴 웨이브 Live2D Qwen 캐릭터 전환 switch character"
+    }
+  }
+}
